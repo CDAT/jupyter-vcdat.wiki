@@ -1,3 +1,4 @@
 Welcome to the jupyter-vcdat wiki!
 
-[Installation](Install)
+[Using](Using)
+[Deploying](Deploy)
