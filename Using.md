@@ -21,4 +21,13 @@ Login , select cori and you are all setup.
 
 Note: You might need to ask to be added to the `uvcdat` group.
 
-# Using VCDAT from acme1
+# Using VCDAT on ACME1
+
+Log into acme 1 via:
+
+```
+ssh -L 8888:acme1.llnl.gov:8888 acme1.llnl.gov
+```
+
+point your browser to:
+http://localhost:8888
