@@ -31,3 +31,7 @@ ssh -L 8888:acme1.llnl.gov:8888 acme1.llnl.gov
 
 point your browser to:
 http://localhost:8888
+
+If it seems to hang or nothing happens sometimes going to:
+http://localhost:8888/hub/home
+And selecting "My Server" seems to help
