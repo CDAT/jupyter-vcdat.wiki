@@ -1,3 +1,5 @@
+#This version is a **BETA RELEASE**. The official version will be release at a later date.
+
 # Using VCDAT on your machine
 
 Follow instructions on [Home Page](https://github.com/CDAT/jupyter-vcdat)
