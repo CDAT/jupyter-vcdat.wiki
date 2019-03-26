@@ -1,4 +1,4 @@
-#This version is a **BETA RELEASE**. The official version will be release at a later date.
+# This version is a **BETA RELEASE**. The official version will be release at a later date.
 
 # Using VCDAT on your machine
 
