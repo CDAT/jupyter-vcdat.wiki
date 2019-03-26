@@ -29,9 +29,12 @@ Log into acme 1 via:
 ssh -L 8888:acme1.llnl.gov:8888 acme1.llnl.gov
 ```
 
-point your browser to:
+Point your browser to:
 http://localhost:8888
+The first time you go to the localhost:8888 address, you will need to sign in using the same username and password you used to log on to acme1.
 
-If it seems to hang or nothing happens sometimes going to:
-http://localhost:8888/hub/home
-And selecting "My Server" seems to help
+If the browser seems to hang or nothing happens you can try one of the following:
+1) refresh the browser a few times until you see some activity (i.e. the Jupyter "loading" image displays) OR
+2) go to http://localhost:8888/hub/home and select "My Server"
+
+Once you have connected and you see something when you go to http://localhost:8888 in your browser, JuptyerLab has loaded and you are now ready to make use of VCDAT and load some data. (Please see the Load Data page for more information.)
