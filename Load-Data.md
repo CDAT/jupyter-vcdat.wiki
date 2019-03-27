@@ -29,6 +29,6 @@ The data will be stored within a subfolder called "sample_data" in the same loca
 
 ## Load the Data
 
-Ensure that your NetCDF data files are located in the same directory from which you started your instance of JupyterLab or in a subdirectory (like sample_data). Once either your own data files or the sample data files provided above are in this directory, they should show up in the JupyterLab browser window. If you do not see them immediately, refresh the browser.
+Ensure that your NetCDF data files are located in the same directory from which you started your instance of JupyterLab or in a subdirectory (like sample_data). Once your own data files or the sample data files provided above are in this directory, they should show up in the JupyterLab browser window. If you do not see them immediately, refresh the browser.
 
 The next step is to [load variables](Load-variables) from a data file.
