@@ -39,4 +39,5 @@ If the browser seems to hang or nothing happens you can try one of the following
 1) refresh the browser a few times until you see some activity (i.e. the Jupyter "loading" image displays) OR
 2) go to http://localhost:8888/hub/home and select "My Server"
 
+# Once Connected
 Once you have connected and you see something when you go to http://localhost:8888 in your browser, JuptyerLab has loaded and you are now ready to make use of VCDAT. Please see the [User Interface](Interface) and [Load Data](Load-Data) pages for more information.
