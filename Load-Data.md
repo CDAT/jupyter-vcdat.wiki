@@ -1,5 +1,14 @@
 This version is a **BETA RELEASE**. The official version will be released at a later date.
 
+VCDAT can read data from the following file types:
+* .nc 
+* .nc3
+* .nc4
+* .ctl
+* .dic
+* .pp
+* .cdf
+
 If you already have data stored on NERSC Cori or acme1 (or your own computer), you can use that data, but it might be worth testing out VCDAT using the following sample data.
 
 ## Sample data
