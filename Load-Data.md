@@ -1,7 +1,7 @@
 This version is a **BETA RELEASE**. The official version will be released at a later date.
 
 VCDAT can read data from the following file types:
-* .nc (netCDF)
+* .nc ([netCDF](https://en.wikipedia.org/wiki/NetCDF))
 * .nc3 (netCDF3)
 * .nc4 (netCDF4)
 * .ctl ()
