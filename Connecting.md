@@ -2,7 +2,7 @@ This version is a **BETA RELEASE**. The official version will be released at a l
 
 # Using VCDAT on your machine
 
-Follow instructions on the [github Home Page](https://github.com/CDAT/jupyter-vcdat)
+Follow instructions on the [GitHub repository home page](https://github.com/CDAT/jupyter-vcdat)
 
 # Using VCDAT at NERSC
 
