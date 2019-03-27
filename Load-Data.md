@@ -19,4 +19,4 @@ The data will be stored in the same location from which you launched your login 
 
 The data files need to be in the directory from which you either logged in to acme1 or Cori or from which you launched the JupyterLab instance on your own computer. Once either your own data files or the sample data files provided above are in this directory, they should show up in the JupyterLab browser window. If you do not see them immediately, refresh the browser.
 
-The next step is to load variables from a data file.
+The next step is to [load variables](Load-variables) from a data file.
