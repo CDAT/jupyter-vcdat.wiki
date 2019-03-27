@@ -1,13 +1,13 @@
 This version is a **BETA RELEASE**. The official version will be released at a later date.
 
 VCDAT can read data from the following file types:
-* .nc 
-* .nc3
-* .nc4
-* .ctl
-* .dic
-* .pp
-* .cdf
+* .nc (netCDF)
+* .nc3 (netCDF3)
+* .nc4 (netCDF4)
+* .ctl ()
+* .dic ()
+* .pp ([UK Met Office meteorological data file](https://en.wikipedia.org/wiki/PP-format))
+* .cdf ([Computable Document Format](https://en.wikipedia.org/wiki/Computable_Document_Format) (CDF), a document standard developed by Wolfram Research)
 
 If you already have data stored on NERSC Cori, acme1, or your own computer, you can use that data, but it might be worth testing out VCDAT using the following sample data.
 
