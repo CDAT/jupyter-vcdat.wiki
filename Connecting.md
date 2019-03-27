@@ -2,7 +2,7 @@ This version is a **BETA RELEASE**. The official version will be released at a l
 
 # Using VCDAT on your machine or a local network
 
-Follow instructions on the [Deploy page](Deploy).
+Follow the instructions on the [Deploy page](Deploy).
 
 # Using VCDAT at NERSC
 
