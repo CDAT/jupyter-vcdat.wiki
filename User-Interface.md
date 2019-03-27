@@ -6,6 +6,6 @@ The VCDAT development team created VCDAT 2.0 as a JupyterLab extension so it mak
 
 When you first launch a JupyterLab instance, you will likely see several Python icons in the Launcher tab of the JupyterLab interface.
 
-To dive right in and open the VCDAT tools, ignore all the Python icons and items in the Launcher tab and click on the CDAT logo (a blue C, ![](https://github.com/CDAT/jupyter-vcdat/blob/next/style/icons/cdat_icon_colored.png) ) on the left side of your screen. This will open the VCDAT controls. If you want to plot some data right away, see the [Load Data](Load-Data) and [Plot Data](Plot-Data) pages.
+To dive right in and open the VCDAT tools, ignore all the Python icons and items in the Launcher tab and click on the CDAT logo (a blue C, <img src="https://github.com/CDAT/jupyter-vcdat/blob/next/style/icons/cdat_icon_colored.png" width="48"> ) on the left side of your screen. This will open the VCDAT controls. If you want to plot some data right away, see the [Load Data](Load-Data) and [Plot Data](Plot-Data) pages.
 
 Other aspects of the interface you might find useful:
