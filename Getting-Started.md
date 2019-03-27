@@ -5,4 +5,4 @@ The following steps will help you to get started using VCDAT:
 2. Get familiar with the [interface](VCDAT-2.0-Interface)
 3. [Load some data](Load-Data)
 4. [Load variables](Load-Variables) from the data
-5. Plot the variables
+5. [Plot the variables](Plot-Variables)
