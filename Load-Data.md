@@ -5,7 +5,7 @@ VCDAT can read data from the following file types:
 * .cdf (netCDF)
 * .nc3 (netCDF3)
 * .nc4 (netCDF4)
-* .ctl (grads/GRIB with control file)
+* .ctl (GrADS/GRIB with control file)
 * .dic (deprecated PCMDI proprietary DRS format)
 * .pp ([UK Met Office meteorological data file](https://en.wikipedia.org/wiki/PP-format))
 
