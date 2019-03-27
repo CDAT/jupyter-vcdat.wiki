@@ -2,12 +2,19 @@ This version is a **BETA RELEASE**. The official version will be released at a l
 
 To install VCDAT 2.0 on your own computer or a local network, you need to run our [install_script](https://github.com/CDAT/jupyter-vcdat/blob/next/install_script.sh). See our [README file.](https://github.com/CDAT/jupyter-vcdat/blob/next/README.md)
 
-Then to launch VCDAT 2.0 run:
+# launch VCDAT 2.0 on your computer
+
+Run
+
 ```
 jupyter-lab
 ```
 
-For a system-wide deployment use:
+This should bring a web page with the lab on it. If not look at the message and copy/paste the URL
+
+# For a system-wide deployment
+
+Use:
 
 ```
 jupyterhub --Spawner.cmd="['jupyter-labhub']" --port 8888
