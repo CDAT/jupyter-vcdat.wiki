@@ -9,7 +9,7 @@ VCDAT can read data from the following file types:
 * .pp
 * .cdf
 
-If you already have data stored on NERSC Cori or acme1 (or your own computer), you can use that data, but it might be worth testing out VCDAT using the following sample data.
+If you already have data stored on NERSC Cori, acme1, or your own computer, you can use that data, but it might be worth testing out VCDAT using the following sample data.
 
 ## Sample data
 
