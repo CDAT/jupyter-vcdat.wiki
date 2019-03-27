@@ -1,6 +1,6 @@
 This version is a **BETA RELEASE**. The official version will be released at a later date.
 
-# Using VCDAT on your machine
+# Using VCDAT on your machine or a local network
 
 Follow instructions in the [readme](https://github.com/CDAT/jupyter-vcdat) file shown on the GitHub repository home page.
 
