@@ -6,7 +6,7 @@ Follow the instructions on the [Deploy page](Deploy).
 
 # Using VCDAT at NERSC
 
-Log onto cori
+Log onto Cori
 
 Create a file named `.override-jupyter` in your HOME directory
 
@@ -19,13 +19,13 @@ Now go to:
 
 https://jupyter-stage.nersc.gov/hub/home
 
-Login , select cori and you are all setup.
+Login, select Cori and you are all setup.
 
 Note: You might need to ask to be added to the `uvcdat` group.
 
 # Using VCDAT on ACME1
 
-Log into acme 1 via:
+Log into acme1 via:
 
 ```
 ssh -L 8888:acme1.llnl.gov:8888 acme1.llnl.gov
