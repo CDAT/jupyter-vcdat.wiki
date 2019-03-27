@@ -12,3 +12,7 @@ For a system-wide deployment use:
 ```
 jupyterhub --Spawner.cmd="['jupyter-labhub']" --port 8888
 ```
+
+And then point your browser to:
+
+http://localhost:8888
