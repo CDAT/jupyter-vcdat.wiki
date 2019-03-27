@@ -7,7 +7,7 @@ To install VCDAT 2.0 on your own computer or a local network, you need to run ou
 Run
 
 ```
-jupyter-lab
+jupyter lab
 ```
 
 This should launch a web page which displays the JupyterLab interface. If this does not occur, look at the message that is displayed, copy the URL in the message and paste it into your browser.
