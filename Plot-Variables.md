@@ -1,1 +1,3 @@
+This version is a BETA RELEASE. The official version will be released at a later date.
+
 Once you've loaded at least one variable, you can plot it using...
