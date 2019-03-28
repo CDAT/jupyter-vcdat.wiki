@@ -12,7 +12,7 @@ VCDAT can read data from the following file types (which CDMS2 will also read):
 If you already have data stored on NERSC Cori, acme1, or your own computer, you can use that data, but it might be worth testing out VCDAT using the sample data below.
 
 ## Open a Notebook
-After installing and launching the JupyterLab interface, it is simplest to open a blank Jupyter notebook. In the "Launcher" tab in the main window, click on the first Python 3 icon which is in the "Notebook" section (as opposed to the "Console" or "Other" sections). Clicking on the Python 3 Notebook icon will open an untitled notebook that uses the Python 3 kernel. In this notebook, you can run the commands below to download some sample data.
+After installing and launching the JupyterLab interface, it is simplest to open a blank Jupyter notebook. In the "Launcher" tab in the main window, click on the first Python 3 icon which is in the "Notebook" section (as opposed to the "Console" or "Other" sections). Clicking on the Python 3 Notebook icon will open an untitled notebook that uses the Python 3 kernel. In this notebook, you can run the commands below to download some sample data. The notebook is automatically saved at frequent intervals, so you don't need to worry about saving it, though you might want to rename it by right clicking on the file name and choosing Rename.
 
 ## Download the Sample Data
 
