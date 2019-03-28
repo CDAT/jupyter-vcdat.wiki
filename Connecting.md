@@ -39,5 +39,14 @@ If the browser seems to hang or nothing happens you can try one of the following
 1) refresh the browser a few times until you see some activity (i.e. the Jupyter "loading" image displays) OR
 2) go to http://localhost:8888/hub/home and select "My Server"
 
+# Using VCDAT on crunchy
+
+Firefox seems to fail, please use Chrome or Safari
+
+1) Make sure you can ping or log to crunchy (i.e you are onsite or connected via VPN)
+2) Point your browser to:
+http://crunchy.llnl.gov:8080
+
+
 # Once Connected
 Once you have connected and you see something when you go to http://localhost:8888 in your browser, JuptyerLab has loaded and you are now ready to make use of VCDAT. Please see the [User Interface](Interface) and [Load Data](Load-Data) pages for next steps and more information.
