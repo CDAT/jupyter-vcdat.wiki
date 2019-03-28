@@ -15,6 +15,9 @@ If you use the downloaded sample data, the second file in the sample_data folder
 * u: u component of wind speed
 * v: v component of wind speed
 
-To load the total cloudiness variable, clt, click on this variable and a red "Axes" button should appear. Click on the "Axes" button to subset the data if desired by moving the blue dots at the ends of the sliders. When satisfied with the subset of data, click on the blue "Load" button in the lower right corner of the window.
+To load the total cloudiness variable, clt, click on this variable and a red "Axes" button should appear. 
+
+Click on the "Axes" button to subset the data if desired by moving the blue dots at the ends of the sliders. When satisfied with the subset of data, click on the blue "Load" button in the lower right corner of the window.
+
 The python code to load that subset of data shows up in the next cell of the notebook displayed in the main window. Now you'll likely want to [plot the data](Plot-Data).
 
