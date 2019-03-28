@@ -6,4 +6,4 @@ The VCDAT development team created VCDAT 2.0 as a JupyterLab extension so it mak
 
 * [Getting Started](Getting-Started)
 * Launch JupyterLab interface from [your computer or a local network](Deploy)
-* [Connect](Connecting) to and launch JupyterLab interface on NERSC's Cori machine or ACME1
+* [Connect](Connecting) to and launch JupyterLab interface on NERSC's Cori machine, LLNL's ACME1 or LLNL's crunchy
