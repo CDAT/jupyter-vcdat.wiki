@@ -6,9 +6,9 @@ Follow the instructions on the [Deploy page](Deploy).
 
 # Using VCDAT at NERSC
 
-Log onto Cori
+Log onto Cori.
 
-Create a file named `.override-jupyter` in your HOME directory
+Create a file named `.override-jupyter` in your HOME directory.
 
 In this file simply add this:
 ```
@@ -41,13 +41,13 @@ If the browser seems to hang or nothing happens you can try one of the following
 
 # Using VCDAT on crunchy
 
-Firefox seems to fail, please use Chrome or Safari
+Firefox seems to fail, please use Chrome or Safari.
 
 1) Make sure you can ping or log to crunchy (i.e you are onsite or connected via VPN)
 2) Point your browser to:
 http://crunchy.llnl.gov:8080
 
-Login using your crunchy credentials
+Login using your crunchy credentials.
 
 # Once Connected
-Once you have connected and you see something when you go to http://localhost:8888 in your browser, JuptyerLab has loaded and you are now ready to make use of VCDAT. Please see the [User Interface](Interface) and [Load Data](Load-Data) pages for next steps and more information.
+Once you have connected and you see something when you go to http://localhost:8888 (or http://crunchy.llnl.gov:8080 if you are on crunchy) in your browser, JuptyerLab has loaded and you are now ready to make use of VCDAT. Please see the [User Interface](Interface) and [Load Data](Load-Data) pages for next steps and more information.
