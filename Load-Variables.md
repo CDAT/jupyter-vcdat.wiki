@@ -19,5 +19,5 @@ To load the total cloudiness variable, clt, click on this variable and a red "Ax
 
 Click on the "Axes" button to subset the data if desired by moving the blue dots at the ends of the sliders. When satisfied with the subset of data, click on the blue "Load" button in the lower right corner of the window.
 
-The python code to load that subset of data shows up in the next cell of the notebook displayed in the main window. Now you'll likely want to [plot the data](Plot-Data).
+The python code to load that subset of data shows up in the next cell of the notebook displayed in the main window. Now you'll likely want to [plot the variables](Plot-Variables).
 
