@@ -47,6 +47,7 @@ Firefox seems to fail, please use Chrome or Safari
 2) Point your browser to:
 http://crunchy.llnl.gov:8080
 
+Login using your crunchy credentials
 
 # Once Connected
 Once you have connected and you see something when you go to http://localhost:8888 in your browser, JuptyerLab has loaded and you are now ready to make use of VCDAT. Please see the [User Interface](Interface) and [Load Data](Load-Data) pages for next steps and more information.
