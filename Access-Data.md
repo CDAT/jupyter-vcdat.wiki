@@ -20,9 +20,14 @@ If you don't see the "Launcher" tab, go to File > New > Notebook as shown below.
 ![](https://cdat.llnl.gov/cdat/vcdat/images/Open_New_Notebook.png)
 
 If it asks you to select a Kernel, choosing Python 3 is a good option:
+![](https://cdat.llnl.gov/cdat/vcdat/images/Choose_Kernel.png)
 
-Once you've opened a blank notebook, you can run the commands below to download some sample data. The notebook is automatically saved at frequent intervals, but it is always a good idea to save it yourself by clicking on the disc icon on the notebook menubar, though you might want to rename it by right clicking on the file name in the left panel and choosing Rename OR right clicking on the Notebook Tab in the main/right panel and choosing Rename Notebook.
+Once you've opened a blank notebook, you can run the commands below to download some sample data. The notebook is automatically saved at frequent intervals, but it is always a good idea to save it yourself by clicking on the disc icon on the notebook menubar, though you might want to rename it by right clicking on the file name in the left panel and choosing Rename OR right clicking on the Notebook Tab in the main/right panel and choosing Rename Notebook as shown here:
+![](https://cdat.llnl.gov/cdat/vcdat/images/Rename_Notebook.png)
+![](https://cdat.llnl.gov/cdat/vcdat/images/Rename_2.png)
 
+To save, click on the disc icon:
+![](https://cdat.llnl.gov/cdat/vcdat/images/Save_Notebook.png)
 
 
 ## Download the Sample Data
