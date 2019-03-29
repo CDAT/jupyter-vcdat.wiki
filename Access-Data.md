@@ -17,14 +17,14 @@ After installing and launching the JupyterLab interface, it is simplest to open 
 Click on the first Python 3 icon which is in the "Notebook" section (as opposed to the "Console" or "Other" sections). Clicking on the Python 3 Notebook icon will open an untitled notebook that uses the Python 3 kernel.
 
 If you don't see the "Launcher" tab, go to File > New > Notebook as shown below. 
-![](https://cdat.llnl.gov/cdat/vcdat/images/Open_New_Notebook.png)
+<img src="https://cdat.llnl.gov/cdat/vcdat/images/Open_New_Notebook.png" width="600"> 
 
 If it asks you to select a Kernel, choosing Python 3 is a good option:
-![](https://cdat.llnl.gov/cdat/vcdat/images/Choose_Kernel.png)
+<img src="https://cdat.llnl.gov/cdat/vcdat/images/Choose_Kernel.png" width="200">
 
 Once you've opened a blank notebook, you can run the commands below to download some sample data. The notebook is automatically saved at frequent intervals, but it is always a good idea to save it yourself by clicking on the disc icon on the notebook menubar, though you might want to rename it by right clicking on the file name in the left panel and choosing Rename OR right clicking on the Notebook Tab in the main/right panel and choosing Rename Notebook as shown here:
 ![](https://cdat.llnl.gov/cdat/vcdat/images/Rename_Notebook.png)
-![](https://cdat.llnl.gov/cdat/vcdat/images/Rename_2.png)
+<img src="https://cdat.llnl.gov/cdat/vcdat/images/Rename_2.png" width="200">
 
 To save, click on the disc icon:
 ![](https://cdat.llnl.gov/cdat/vcdat/images/Save_Notebook.png)
