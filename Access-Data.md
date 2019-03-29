@@ -12,7 +12,17 @@ VCDAT can read data from the following file types (which CDMS2 will also read):
 If you already have data stored on NERSC Cori, acme1, or your own computer or local network, you can use that data, but it might be worth testing out VCDAT using the sample data below.
 
 ## Open a Notebook
-After installing and launching the JupyterLab interface, it is simplest to open a blank Jupyter notebook. In the "Launcher" tab in the main window, click on the first Python 3 icon which is in the "Notebook" section (as opposed to the "Console" or "Other" sections). Clicking on the Python 3 Notebook icon will open an untitled notebook that uses the Python 3 kernel. In this notebook, you can run the commands below to download some sample data. The notebook is automatically saved at frequent intervals, so you don't need to worry about saving it, though you might want to rename it by right clicking on the file name and choosing Rename.
+After installing and launching the JupyterLab interface, it is simplest to open a blank Jupyter notebook. There are two ways to do this. If your screen looks something like this (with a "Launcher" tab in the main window):
+
+Click on the first Python 3 icon which is in the "Notebook" section (as opposed to the "Console" or "Other" sections). Clicking on the Python 3 Notebook icon will open an untitled notebook that uses the Python 3 kernel.
+
+If you don't see the "Launcher" tab, go to File > New > Notebook as shown below. 
+
+If it asks you to select a Kernel, choosing Python 3 is a good option:
+
+Once you've opened a blank notebook, you can run the commands below to download some sample data. The notebook is automatically saved at frequent intervals, but it is always a good idea to save it yourself by clicking on the disc icon on the notebook menubar, though you might want to rename it by right clicking on the file name in the left panel and choosing Rename OR right clicking on the Notebook Tab in the main/right panel and choosing Rename Notebook.
+
+
 
 ## Download the Sample Data
 
