@@ -11,9 +11,9 @@ You may still see the error message about the data not being UTC-8 encoded, but 
 
 # Total Cloudiness (clt.nc) Example
 In the downloaded sample data, you will find a total cloudiness netCDF file called clt.nc. It contains three variables:
-* clt: total cloudiness on a monthly basis for 10 years from January 1979 up to and including December 1988.
-* u: eastward component of wind speed (i.e. wind blowing from west to east)
-* v: northward component of wind speed (i.e. wind blowing from south to north)
+* **clt**: total cloudiness on a monthly basis for 10 years from January 1979 up to and including December 1988.
+* **u**: eastward component of wind speed (i.e. wind blowing from west to east)
+* **v**: northward component of wind speed (i.e. wind blowing from south to north)
 
 To load the total cloudiness variable, clt, click on this variable and a red "Axes" button should appear. 
 
