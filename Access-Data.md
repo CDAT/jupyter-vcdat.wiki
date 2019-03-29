@@ -24,6 +24,7 @@ If it asks you to select a Kernel, choosing Python 3 is a good option:
 
 <img src="https://cdat.llnl.gov/cdat/vcdat/images/Choose_Kernel.png" width="300">
 
+# Saving and Renaming a Notebook
 Once you've opened a blank notebook, you can run the commands below to download some sample data. The notebook is automatically saved at frequent intervals, but it is always a good idea to save it yourself by clicking on the disc icon on the notebook menubar, though you might want to rename it by right clicking on the file name in the left panel and choosing Rename OR right clicking on the Notebook Tab in the main/right panel and choosing Rename Notebook as shown here:
 
 ![](https://cdat.llnl.gov/cdat/vcdat/images/Rename_Notebook.png)
