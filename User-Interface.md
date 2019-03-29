@@ -4,7 +4,7 @@ This page highlights some key aspects of the VCDAT 2.0 user interface.
 
 The VCDAT development team created VCDAT 2.0 as a JupyterLab extension so it makes use of all the generic features available via the [JupyterLab interface](https://jupyterlab.readthedocs.io/en/stable/user/interface.html), but adds additional functionality needed to perform VCDAT functions like selecting a subset of data from a NetCDF file and plotting that subset of data.
 
-When you first launch JupyterLab for the first time, you will likely see several Python icons in the Launcher tab of the JupyterLab interface as shown below. Depending on how you launched the JupyterLab interface (on your own computer/network or via Cori, acme1 or crunchy) you may or may not see files in the lefthand pane. The screenshot from acme1 below does not show any files in the left panel.
+When you launch JupyterLab for the first time, you will likely see several Python icons in the Launcher tab of the JupyterLab interface as shown below. Depending on how you launched the JupyterLab interface (on your own computer/network or via Cori, acme1 or crunchy) you may or may not see files in the lefthand pane. The screenshot from acme1 below does not show any files in the left panel.
 
 ![](https://cdat.llnl.gov/cdat/vcdat/images/Launch_Initial_View.png)
 
