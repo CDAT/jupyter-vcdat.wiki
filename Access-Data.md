@@ -13,7 +13,7 @@ If you already have data stored on NERSC Cori, acme1, or your own computer or lo
 
 ## Open a Notebook
 After installing and launching the JupyterLab interface, it is simplest to open a blank Jupyter notebook. There are two ways to do this. If your screen looks something like this (with a "Launcher" tab in the main window):
-
+![](https://cdat.llnl.gov/cdat/vcdat/images/Launch_Initial_View.png)
 Click on the first Python 3 icon which is in the "Notebook" section (as opposed to the "Console" or "Other" sections). Clicking on the Python 3 Notebook icon will open an untitled notebook that uses the Python 3 kernel.
 
 If you don't see the "Launcher" tab, go to File > New > Notebook as shown below. 
