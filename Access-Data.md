@@ -17,6 +17,7 @@ After installing and launching the JupyterLab interface, it is simplest to open 
 Click on the first Python 3 icon which is in the "Notebook" section (as opposed to the "Console" or "Other" sections). Clicking on the Python 3 Notebook icon will open an untitled notebook that uses the Python 3 kernel.
 
 If you don't see the "Launcher" tab, go to File > New > Notebook as shown below. 
+![](https://cdat.llnl.gov/cdat/vcdat/images/Open_New_Notebook.png)
 
 If it asks you to select a Kernel, choosing Python 3 is a good option:
 
