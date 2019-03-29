@@ -17,7 +17,7 @@ exec /global/common/software/uvcdat/miniconda3/envs/jupyter-vcdat/bin/jupyter-la
 
 Now go to:
 
-https://jupyter-stage.nersc.gov/hub/home
+https://jupyter-dev.nersc.gov/hub/home
 
 Login, select Cori and you are all setup.
 
