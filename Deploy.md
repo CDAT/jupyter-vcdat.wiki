@@ -18,6 +18,14 @@ Serving notebooks from local directory: /home/jovyan
 The Jupyter Notebook is running at:
 http://(55161a793285 or 127.0.0.1):8888/?token=20bbbe820ddf95d0e269cbec61e131ead96e3ea3020db8c2
 ```
+or
+
+```
+To access the notebook, open this file in a browser:
+        file:///home/jovyan/.local/share/jupyter/runtime/nbserver-6-open.html
+Or copy and paste one of these URLs:
+        http://(1134c04418bd or 127.0.0.1):8888/?token=b0614dec17c932e46e28f300beec61fd49c87ecd103f1cdf
+```
 
 Point your browser to:
 
