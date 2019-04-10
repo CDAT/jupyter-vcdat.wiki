@@ -29,8 +29,7 @@ for example:
 
 Make sure to match the token value. 
 
-NOTE: Google Chrome is the preferred browser.
-
+**NOTE: Google Chrome is the preferred browser.**
 
 
 To access your local files simply mount them in the docker command line:
