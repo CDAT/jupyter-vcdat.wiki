@@ -20,6 +20,7 @@ http://(55161a793285 or 127.0.0.1):8888/?token=20bbbe820ddf95d0e269cbec61e131ead
 ```
 
 Point your browser to:
+
 `http://localhost:8888/?token=INSERT_YOUR_TOKEN_VALUE_HERE`
 
 for example:
