@@ -23,7 +23,7 @@ Point your browser to:
 `http://localhost:8888/?token=INSERT_YOUR_TOKEN_VALUE_HERE`
 
 for example:
-'http://localhost:8888/?token=20bbbe820ddf95d0e269cbec61e131ead96e3ea3020db8c2'
+`http://localhost:8888/?token=20bbbe820ddf95d0e269cbec61e131ead96e3ea3020db8c2`
 
 Make sure to match the token value.
 
