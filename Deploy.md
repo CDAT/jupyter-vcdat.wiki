@@ -16,14 +16,14 @@ Look in the output for the token value, for example:
 Serving notebooks from local directory: /home/jovyan
 0 active kernels
 The Jupyter Notebook is running at:
-http://(55161a793285 or 127.0.0.1):8888/**?token=20bbbe820ddf95d0e269cbec61e131ead96e3ea3020db8c2**
+http://(55161a793285 or 127.0.0.1):8888/?token=20bbbe820ddf95d0e269cbec61e131ead96e3ea3020db8c2
 ```
 
 Point your browser to:
-http://localhost:8888/?token=INSERT_YOUR_TOKEN_VALUE_HERE
+`http://localhost:8888/?token=INSERT_YOUR_TOKEN_VALUE_HERE`
 
 for example:
-http://localhost:8888/?token=20bbbe820ddf95d0e269cbec61e131ead96e3ea3020db8c2
+'http://localhost:8888/?token=20bbbe820ddf95d0e269cbec61e131ead96e3ea3020db8c2'
 
 Make sure to match the token value.
 
