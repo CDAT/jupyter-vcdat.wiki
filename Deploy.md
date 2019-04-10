@@ -36,7 +36,7 @@ To access your local files simply mount them in the docker command line:
 docker run -p 8081:8081  -p 8888:8888 -v $PWD:/home/jovyan/my_data -it  cdoutrix/vcdat:latest jupyter-lab
 ```
 
-This will mount your current directory into ~/my_data on the container
+This will mount your current directory into ~/my_data in the container.
 
 
 # From sources
