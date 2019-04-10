@@ -43,7 +43,7 @@ NOTE: Google Chrome is the preferred browser.
 
 # Using VCDAT on crunchy
 
-Firefox seems to fail, so please use Chrome or Safari. Google Chrome is the preferred browser.
+Firefox seems to fail, so please use Google Chrome which is the preferred browser.
 
 Point your browser to:
 http://crunchy.llnl.gov:8080
