@@ -2,7 +2,9 @@ This version is a **BETA RELEASE**. The official version will be released at a l
 
 # From Docker
 
-To install docker on your system run:
+First install [docker](https://docs.docker.com/) on your system.
+
+Then run:
 
 ```
 docker run -p 8081:8081  -p 8888:8888 -it  cdoutrix/vcdat:latest jupyter-lab
