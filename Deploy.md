@@ -2,9 +2,7 @@ This version is a **BETA RELEASE**. The official version will be released at a l
 
 # From Docker
 
-Install docker on your system
-
-run:
+To install docker on your system run:
 
 ```
 docker run -p 8081:8081  -p 8888:8888 -it  cdoutrix/vcdat:latest jupyter-lab
@@ -28,6 +26,7 @@ for example:
 `http://localhost:8888/?token=20bbbe820ddf95d0e269cbec61e131ead96e3ea3020db8c2`
 
 Make sure to match the token value.
+
 
 To access your local files simply mount them in the docker command line:
 
