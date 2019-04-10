@@ -67,9 +67,9 @@ http://localhost:8888
 
 # Using kubernetes
 
-Setup `kubernetes` and `helm` following steps [from this page](https://z2jh.jupyter.org/en/latest/index.html)
+Setup `kubernetes` and `helm` following steps [from this page](https://z2jh.jupyter.org/en/latest/index.html).
 
-We provide an example of [config.yaml](https://raw.githubusercontent.com/CDAT/jupyter-vcdat/master/kube/config.yaml)
+We provide an example of [config.yaml](https://raw.githubusercontent.com/CDAT/jupyter-vcdat/master/kube/config.yaml).
 
 On a mac after installing docker edge version (or doing a factory reset of docker) I enable kubernetes and run
 
@@ -102,7 +102,7 @@ hub-5f9d768d8d-7zpvv     1/1     Running   0          2m58s
 proxy-86dd4bd45c-q9pqg   1/1     Running   0          3m1s
 ```
 
-On my mac the result of:
+On my mac the result of the following line of code
 ```
 kubectl get service --namespace jhub
 ```
