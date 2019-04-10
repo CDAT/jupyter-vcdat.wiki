@@ -1,5 +1,38 @@
 This version is a **BETA RELEASE**. The official version will be released at a later date.
 
+# From Docker
+
+Install docker on your system
+
+run:
+
+```
+docker run -p 8081:8081  -p 8888:8888 -it  cdoutrix/vcdat:latest jupyter-lab
+```
+
+Look in the output for the token value, for example:
+
+```
+Serving notebooks from local directory: /home/jovyan
+0 active kernels
+The Jupyter Notebook is running at:
+http://(55161a793285 or 127.0.0.1):8888/?token=20bbbe820ddf95d0e269cbec61e131ead96e3ea3020db8c2
+```
+
+Point your browser to:
+
+http://localhost:8888/?token=20bbbe820ddf95d0e269cbec61e131ead96e3ea3020db8c2
+
+Make sure to match the token value
+
+To access your local files simply mount them in the docker command line:
+
+```
+docker run -p 8081:8081  -p 8888:8888 -v $PWD:/my_data -it  cdoutrix/vcdat:latest jupyter-lab
+```
+
+This will mount your current directory into /my_data on the container
+
 
 # From sources
 
