@@ -27,7 +27,10 @@ for example:
 
 `http://localhost:8888/?token=20bbbe820ddf95d0e269cbec61e131ead96e3ea3020db8c2`
 
-Make sure to match the token value.
+Make sure to match the token value. 
+
+NOTE: Google Chrome is the preferred browser.
+
 
 
 To access your local files simply mount them in the docker command line:
