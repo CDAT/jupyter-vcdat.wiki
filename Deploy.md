@@ -43,7 +43,7 @@ This will mount your current directory into ~/my_data in the container.
 
 # From sources
 
-To install VCDAT 2.0 on your own computer or a local network, you need to run our [install_script](https://github.com/CDAT/jupyter-vcdat/blob/next/install_script.sh). See our [README file.](https://github.com/CDAT/jupyter-vcdat/blob/next/README.md)
+To install VCDAT 2.0 on your own computer or a local network, you need to run our [install_script](https://github.com/CDAT/jupyter-vcdat/blob/master/install_script.sh). See our [README file.](https://github.com/CDAT/jupyter-vcdat/blob/master/README.md)
 
 ## Launch VCDAT 2.0 on your computer
 
