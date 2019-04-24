@@ -15,6 +15,11 @@ In this file simply add this:
 exec /global/common/software/uvcdat/miniconda3/envs/jupyter-vcdat/bin/jupyter-labhub "$@"
 ```
 
+Make the file executable:
+```
+chmod +x .override-jupyter
+```
+
 Now go to:
 
 https://jupyter.nersc.gov/hub/home
