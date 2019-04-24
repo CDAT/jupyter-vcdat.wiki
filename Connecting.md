@@ -17,11 +17,11 @@ exec /global/common/software/uvcdat/miniconda3/envs/jupyter-vcdat/bin/jupyter-la
 
 Now go to:
 
-https://jupyter-dev.nersc.gov/hub/home
+https://jupyter.nersc.gov/hub/home
 
 Login, select Cori and you are all setup.
 
-Note: You might need to ask to be added to the `uvcdat` group.
+Note: You might need to ask to be added to the `uvcdat` group. Please email cdat-support@llnl.gov
 
 # Using VCDAT on ACME1
 
