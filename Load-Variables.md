@@ -1,6 +1,6 @@
 This version is a **BETA RELEASE**. The official version will be released at a later date.
 
-To load variables from a data file you have [already accessed](Access-Data), open the VCDAT control panel if it is not already open by clicking on the CDAT logo  <img src="https://github.com/CDAT/jupyter-vcdat/blob/next/style/icons/cdat_icon_colored.png" width="20">  on the left side of your screen.
+To load variables from a data file you have [already accessed](Access-Data), open the VCDAT control panel if it is not already open by clicking on the CDAT logo  <img src="https://github.com/CDAT/jupyter-vcdat/blob/master/style/icons/cdat_icon_colored.png" width="20">  on the left side of your screen.
 
 Once the VCDAT control panel is open, click on the "Load Variables" button. Next **double click** on the data/netCDF file in which you are interested (for example the clt.nc netCDF file). 
 
