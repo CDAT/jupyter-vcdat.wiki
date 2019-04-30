@@ -48,7 +48,14 @@ NOTE: Google Chrome is the preferred browser.
 
 # Using VCDAT on crunchy
 
-Firefox seems to fail, so please use Google Chrome which is the preferred browser.
+Please use Google Chrome which is the preferred browser.
+
+If you are using firefox and it keeps redirecting you to the https site do the following (in Firefox):
+
+```
+    Go to about:config
+    Look for network.stricttransportsecurity.preloadlist and set it to "false"
+```
 
 Point your browser to:
 http://crunchy.llnl.gov:8080
