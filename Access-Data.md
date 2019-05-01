@@ -58,6 +58,16 @@ The data will be stored within a subfolder called "sample_data" in the same loca
 
 ## Using Your Own Data
 
-Ensure that your NetCDF data files are located in the same directory from which you launched the JupyterLab interface or in a subdirectory (like sample_data). Once your own data files are in this directory, they should automatically show up in the JupyterLab interface and be listed in the left panel. If you do not see them immediately, refresh the browser. If you still do not see the files, click on the grey file folder in the top left corner of the interface to make sure the list of files is showing.
+Ensure that your NetCDF data files are **located in the same directory from which you launched the JupyterLab interface or in a subdirectory** (like sample_data). Once your own data files are in this directory, they should automatically show up in the JupyterLab interface and be listed in the left panel. If you do not see them immediately, refresh the browser. If you still do not see the files, click on the grey file folder in the top left corner of the interface to make sure the list of files is showing.
+
+If you need to access data outside of your *top* directory, you can create a symbolic link to them.
+
+For example assuming you would like to access data in `/scratch/some_data` (and assuming you can access this directory), simply go to the *top* directory of your user space (usually `$HOME`) and run this command
+
+```bash
+ln -s /scratch/some_data my_link_to_some_data
+```
+
+Now in the jupyter interfact you should see a directory called `my_link_to_some_data` simply click on it and you are here you wanted to be.
 
 The next step is to [load variables](Load-variables) from a data file.
