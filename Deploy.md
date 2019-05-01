@@ -1,6 +1,48 @@
 This version is a **BETA RELEASE**. The official version will be released at a later date.
 
-# From Docker
+There are many ways to deploy VCDAT on your system
+  * [from sources](#from-sources)
+  * [using docker](#using-docker)
+  * [using Kubernetes](#using-kubernetes)
+
+# From Source
+
+To install VCDAT 2.0 on your own computer or a local network, you need to download our [install_script](https://github.com/CDAT/jupyter-vcdat/blob/master/install_script.sh). 
+
+And then run it:
+
+```bash
+bash ./install_script.sh
+```
+
+For more info see our [README file.](https://github.com/CDAT/jupyter-vcdat/blob/master/README.md)
+
+
+## Launch VCDAT 2.0 on your computer
+
+Run
+
+```
+jupyter lab
+```
+
+This should launch a web page which displays the JupyterLab interface. If this does not occur, look at the message that is displayed, copy the URL in the message and paste it into your browser.
+
+## For a system-wide deployment
+
+Use:
+
+```
+jupyterhub --Spawner.cmd="['jupyter-labhub']" --port 8888
+```
+
+And then point your browser to:
+
+http://localhost:8888
+
+
+
+# Using Docker
 
 First install [docker](https://docs.docker.com/) on your system.
 
@@ -39,33 +81,6 @@ docker run -p 8081:8081  -p 8888:8888 -v $PWD:/home/jovyan/my_data -it  cdoutrix
 ```
 
 This will mount your current directory into ~/my_data in the container.
-
-
-# From sources
-
-To install VCDAT 2.0 on your own computer or a local network, you need to run our [install_script](https://github.com/CDAT/jupyter-vcdat/blob/master/install_script.sh). See our [README file.](https://github.com/CDAT/jupyter-vcdat/blob/master/README.md)
-
-## Launch VCDAT 2.0 on your computer
-
-Run
-
-```
-jupyter lab
-```
-
-This should launch a web page which displays the JupyterLab interface. If this does not occur, look at the message that is displayed, copy the URL in the message and paste it into your browser.
-
-## For a system-wide deployment
-
-Use:
-
-```
-jupyterhub --Spawner.cmd="['jupyter-labhub']" --port 8888
-```
-
-And then point your browser to:
-
-http://localhost:8888
 
 # Using kubernetes
 
