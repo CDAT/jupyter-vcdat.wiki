@@ -6,6 +6,8 @@ Follow the instructions on the [Deploy page](Deploy).
 
 # Using VCDAT at NERSC
 
+You need to ask to be added to the `uvcdat` group. Please email cdat-support@llnl.gov
+
 Log onto Cori.
 
 Create a file named `.override-jupyter` in your HOME directory.
@@ -26,7 +28,6 @@ https://jupyter.nersc.gov/hub/home
 
 Login, select Cori and you are all setup.
 
-Note: You might need to ask to be added to the `uvcdat` group. Please email cdat-support@llnl.gov
 
 # Using VCDAT on ACME1
 
