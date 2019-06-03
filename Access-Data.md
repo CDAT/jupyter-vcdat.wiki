@@ -8,6 +8,7 @@ VCDAT can read data from the following file types (which CDMS2 will also read):
 * .ctl ([GrADS](https://en.wikipedia.org/wiki/GrADS)/GRIB with control file)
 * .dic (deprecated PCMDI proprietary DRS format)
 * .pp ([UK Met Office meteorological data file](https://en.wikipedia.org/wiki/PP-format))
+* .xml (cdscan aggregation files)
 
 If you already have data stored on NERSC Cori, acme1, or your own computer or local network, you can use that data, but it might be worth testing out VCDAT using the sample data below.
 
