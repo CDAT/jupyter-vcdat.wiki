@@ -43,7 +43,7 @@ To save, click on the disc icon:
 
 To download some test data we've provided, enter the code below within a cell in a Jupyter notebook (like the untitled notebook you just opened) and run the cell by holding down shift and pressing enter while that cell is highlighted:
 
-```
+```python
 import vcs
 import cdms2
 import cdat_info
