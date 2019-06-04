@@ -10,36 +10,9 @@ VCDAT can read data from the following file types (which CDMS2 will also read):
 
 If you already have data stored on NERSC Cori, acme1, or your own computer or local network, you can use that data, but it might be worth testing out VCDAT using the sample data below.
 
-## Open a Notebook
-After installing and launching the JupyterLab interface, it is simplest to open a blank Jupyter notebook. There are two ways to do this. If your screen looks something like this (with a "Launcher" tab in the main window):
-![](https://cdat.llnl.gov/cdat/vcdat/images/Launch_Initial_View.png)
-Click on the first Python 3 icon which is in the "Notebook" section (as opposed to the "Console" or "Other" sections). Clicking on the Python 3 Notebook icon will open an untitled notebook that uses the Python 3 kernel.
-
-If you don't see the "Launcher" tab, go to File > New > Notebook as shown below. 
-
-<img src="https://cdat.llnl.gov/cdat/vcdat/images/Open_New_Notebook.png" width="600"> 
-
-If it asks you to select a Kernel, choosing Python 3 is a good option:
-
-<img src="https://cdat.llnl.gov/cdat/vcdat/images/Choose_Kernel.png" width="300">
-
-# Saving and Renaming a Notebook
-Once you've opened a blank notebook, you can run the commands below to download some sample data. The notebook is automatically saved at frequent intervals, but it is always a good idea to save it yourself by clicking on the disc icon on the notebook menubar, though you might want to rename it by right clicking on the file name in the left panel and choosing Rename OR right clicking on the Notebook Tab in the main/right panel and choosing Rename Notebook as shown here:
-
-![](https://cdat.llnl.gov/cdat/vcdat/images/Rename_Notebook.png)
-
-<img src="https://cdat.llnl.gov/cdat/vcdat/images/Rename_2.png" width="300">
-
-
-
-To save, click on the disc icon:
-
-![](https://cdat.llnl.gov/cdat/vcdat/images/Save_Notebook.png)
-
-
 ## Download the Sample Data
 
-To download some test data we've provided, enter the code below within a cell in a Jupyter notebook (like the untitled notebook you just opened) and run the cell by holding down shift and pressing enter while that cell is highlighted:
+To download some test data we've provided, enter the code below within a cell in a Jupyter notebook (like the untitled notebook you opened on the [User Interface](User-Interface) page) and run the cell by holding down shift and pressing enter while that cell is highlighted:
 
 ```python
 import vcs
@@ -67,6 +40,6 @@ For example assuming you would like to access data in `/scratch/some_data` (and 
 ln -s /scratch/some_data my_link_to_some_data
 ```
 
-Now in the jupyter interfact you should see a directory called `my_link_to_some_data` simply click on it and you are here you wanted to be.
+Now in the jupyter interface you should see a directory called `my_link_to_some_data` simply click on it and you are where you want to be.
 
 The next step is to [load variables](Load-variables) from a data file.
