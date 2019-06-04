@@ -1,10 +1,8 @@
-This version is a **BETA RELEASE**. The official version will be released at a later date.
-
 To load variables from a data file you have [already accessed](Access-Data), open the VCDAT control panel if it is not already open by clicking on the CDAT logo  <img src="https://github.com/CDAT/jupyter-vcdat/blob/master/style/icons/cdat_icon_colored.png" width="20">  on the left side of your screen.
 
 Once the VCDAT control panel is open, click on the "Load Variables" button. Next **double click** on the data/netCDF file in which you are interested (for example the clt.nc netCDF file). 
 
-JupyteLab file browser allows to double click on a file to open it. Unfortunately in a browser this means loading the whole file into the browser. For netCDF files this is not practical (these files can be several Gb), so we kill the transfer and take over. Unfortunately this brings up the following error message. Please ***ignore safely*** the error message and move on. Jupyterlab is aware of this and is implementing a solution for big files.
+The JupyterLab file browser allows you to double click on a file to open it. Unfortunately this means loading the whole file into the browser. For netCDF files this is not practical (these files can be several Gb), so we kill the transfer to prevent the file from loading. Unfortunately this brings up the following error message. You can ***safely ignore*** the error message and move on. The creators of Jupyterlab are aware of the problem and are implementing a solution for big files.
 
 ![File Loading Message In VCDAT](https://cdat.llnl.gov/cdat/vcdat/images/file_load_error_vcdat.png)
 
