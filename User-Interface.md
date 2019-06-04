@@ -19,7 +19,7 @@ If it asks you to select a Kernel, choosing Python 3 is a good option:
 
 <img src="https://cdat.llnl.gov/cdat/vcdat/images/Choose_Kernel.png" width="300">
 
-# Saving and Renaming a Notebook
+## Saving and Renaming a Notebook
 Once you've opened a blank notebook, you can run the commands below to download some sample data. The notebook is automatically saved at frequent intervals, but it is always a good idea to save it yourself by clicking on the disc icon on the notebook menubar, though you might want to rename it by right clicking on the file name in the left panel and choosing Rename OR right clicking on the Notebook Tab in the main/right panel and choosing Rename Notebook as shown here:
 
 ![](https://cdat.llnl.gov/cdat/vcdat/images/Rename_Notebook.png)
@@ -32,9 +32,12 @@ To save, click on the disc icon:
 
 ![](https://cdat.llnl.gov/cdat/vcdat/images/Save_Notebook.png)
 
+## Use the VCDAT tools
 
 The CDAT logo  <img src="https://github.com/CDAT/jupyter-vcdat/blob/master/style/icons/cdat_icon_colored.png" width="20">  on the left side of your screen will open the VCDAT controls.
 
+## Next Steps
 Next you'll likely want to work with some data (see the [Access Data](Access-Data) page), [load some variables](Load-Variables), and [plot the data](Plot-Data).
 
+## Additional Resources
 For more detailed information on the user interface, see the JupyterLab interface [documentation](https://jupyterlab.readthedocs.io/en/stable/user/interface.html).
