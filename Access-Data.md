@@ -1,5 +1,3 @@
-This version is a **BETA RELEASE**. The official version will be released at a later date.
-
 VCDAT can read data from the following file types (which CDMS2 will also read):
 * .nc ([netCDF](https://en.wikipedia.org/wiki/NetCDF))
 * .cdf (netCDF)
