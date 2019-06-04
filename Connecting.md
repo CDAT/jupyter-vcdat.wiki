@@ -1,5 +1,3 @@
-This version is a **BETA RELEASE**. The official version will be released at a later date.
-
 # Using VCDAT on your machine or a local network
 
 Follow the instructions on the [Deploy page](Deploy).
