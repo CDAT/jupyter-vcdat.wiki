@@ -18,8 +18,12 @@ For more info see our [README file.](https://github.com/CDAT/jupyter-vcdat/blob/
 
 ## Launch VCDAT 2.0 on your computer
 
-Run
+If you haven't already, activate the jupyter-vcdat environment since it includes the code to run Jupyter Lab and your base environment likely does not have it installed.
+```
+conda activate jupyter-vcdat
+```
 
+Then run:
 ```
 jupyter lab
 ```
