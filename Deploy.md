@@ -1,5 +1,3 @@
-This version is a **BETA RELEASE**. The official version will be released at a later date.
-
 There are many ways to deploy VCDAT on your system
   * [from sources](#from-sources)
   * [using docker](#using-docker)
