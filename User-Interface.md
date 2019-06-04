@@ -34,7 +34,7 @@ To save, click on the disc icon:
 
 ## Use the VCDAT tools
 
-The CDAT logo  <img src="https://github.com/CDAT/jupyter-vcdat/blob/master/style/icons/cdat_icon_colored.png" width="20">  on the left side of your screen will open the VCDAT controls.
+The CDAT logo  <img src="https://github.com/CDAT/jupyter-vcdat/blob/master/style/icons/cdat_icon_colored.png" width="20">  on the left side of your screen will open the VCDAT controls. This is where you can load and plot variables.
 
 ## Next Steps
 Next you'll likely want to work with some data (see the [Access Data](Access-Data) page), [load some variables](Load-Variables), and [plot the data](Plot-Variables).
