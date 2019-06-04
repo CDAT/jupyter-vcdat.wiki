@@ -37,7 +37,7 @@ To save, click on the disc icon:
 The CDAT logo  <img src="https://github.com/CDAT/jupyter-vcdat/blob/master/style/icons/cdat_icon_colored.png" width="20">  on the left side of your screen will open the VCDAT controls.
 
 ## Next Steps
-Next you'll likely want to work with some data (see the [Access Data](Access-Data) page), [load some variables](Load-Variables), and [plot the data](Plot-Data).
+Next you'll likely want to work with some data (see the [Access Data](Access-Data) page), [load some variables](Load-Variables), and [plot the data](Plot-Variables).
 
 ## Additional Resources
 For more detailed information on the user interface, see the JupyterLab interface [documentation](https://jupyterlab.readthedocs.io/en/stable/user/interface.html).
