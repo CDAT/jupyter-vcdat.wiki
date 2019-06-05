@@ -6,7 +6,7 @@ The JupyterLab file browser allows you to double click on a file to open it. Unf
 
 ![File Loading Message In VCDAT](https://cdat.llnl.gov/cdat/vcdat/images/file_load_error_vcdat.png)
 
-When a list of variables displays (it can take a few seconds the first time), select a variable in which you are interested and click on the red "Axes" button. Next move the sliders to create a subset of data from the file.
+When a list of variables displays (it can take a few seconds the first time), select a variable in which you are interested and click on the red "Edit" button. Next move the sliders to create a subset of data from the file.
 
 If you see the "not UTC-8 encoded" error and nothing happens after you click OK, follow these steps:
 1. Type ```import cdms2``` in a Jupyter notebook cell.
@@ -19,9 +19,9 @@ In the downloaded sample data, you will find a total cloudiness netCDF file call
 * **u**: eastward component of wind speed (i.e. wind blowing from west to east)
 * **v**: northward component of wind speed (i.e. wind blowing from south to north)
 
-To load the total cloudiness variable, clt, click on this variable and a red "Axes" button should appear. 
+To load the total cloudiness variable, clt, click on this variable and a red "Edit" button should appear. 
 
-Click on the "Axes" button to subset the data if desired by moving the blue dots at the ends of the sliders. When satisfied with the subset of data, click on the blue "Load" button in the lower right corner of the window.
+Click on the "Edit" button to subset the data if desired by moving the blue dots at the ends of the sliders. When satisfied with the subset of data, click on the blue "Load" button in the lower right corner of the window.
 
 The python code to load that subset of data shows up in the next cell of the notebook displayed in the main window. Now you'll likely want to [plot the variables](Plot-Variables).
 
