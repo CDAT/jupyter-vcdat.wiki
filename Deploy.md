@@ -5,11 +5,14 @@ There are many ways to deploy VCDAT on your system
 
 # From Source
 
-To install VCDAT 2.0 on your own computer or a local network, you need to download our [install_script](https://github.com/CDAT/jupyter-vcdat/blob/master/install_script.sh). 
+To install VCDAT 2.0 on your own computer or a local network, clone the jupyter-vcdat github repo:
+```
+git clone https://github.com/CDAT/jupyter-vcdat.git
+```
 
-And then run it:
+Change into the directory containing the repo and type in the following commands:
 
-```bash
+```
 bash ./install_script.sh
 ```
 
@@ -21,6 +24,10 @@ For more info see our [README file.](https://github.com/CDAT/jupyter-vcdat/blob/
 If you haven't already, activate the jupyter-vcdat environment since it includes the code to run JupyterLab and your base environment likely does not have it installed.
 ```
 conda activate jupyter-vcdat
+```
+If this command fails, try:
+```
+source activate jupyter-vcdat
 ```
 
 Then run:
