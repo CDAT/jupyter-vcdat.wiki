@@ -42,4 +42,5 @@ ln -s /scratch/some_data my_link_to_some_data
 
 Now in the jupyter interface you should see a directory called `my_link_to_some_data` simply click on it and you are where you want to be.
 
+## Next Step
 The next step is to [load variables](Load-variables) from a data file.
