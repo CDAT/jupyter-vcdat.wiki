@@ -32,7 +32,7 @@ source activate jupyter-vcdat
 
 Then run:
 ```
-jupyter lab
+jupyter-lab
 ```
 
 This should launch a web page which displays the JupyterLab interface. If this does not occur, look at the message that is displayed, copy the URL in the message and paste it into your browser.
