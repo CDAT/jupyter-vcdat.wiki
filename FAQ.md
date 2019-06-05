@@ -1,15 +1,15 @@
 # Frequently Asked Questions (FAQ)
 
 ### Q1. How do I change the colormap?
-In a cell type 
+To see all the available colormaps, such as "rainbow" or "AMIP", type the following into a cell in a Jupyter notebook within the JupyterLab interface. 
 ```python
 vcs.listelements("colormap")
 ```
-this shows the available colormaps, like "rainbow"
 
-To change the colormap on your active canvas
+To change the colormap on your active canvas (the active image) type the following into a cell, then click on the "plot" button to replot the image/canvas.
 ```python
 canvas.setcolormap("rainbow")
 ```
 
-Then click on the "plot" button again to replot
+### Q2. Can I link to data that is not in the directory structure from which I launched JupyterLab?
+If you want to access data outside of your top directory, you can create a symbolic link to the data. Details are described in the middle of the [Using Your Own Data](https://github.com/CDAT/jupyter-vcdat/wiki/Access-Data#using-your-own-data) section of the Access Data wiki page.
