@@ -10,7 +10,7 @@ To get familiar with JupyterLab please [watch this video](https://www.youtube.co
 The following steps will help you to get started using VCDAT:
 1. First connect to the instance of JupyterLab running VCDAT 2.0 by following [these instructions](Connecting)
 2. Get familiar with the [user interface](User-Interface)
-3. [Access some data](Access-Data)
+3. Access some data by viewing [this wiki page](Access-Data) and/or running this [Getting Started Jupyter Notebook](https://raw.githubusercontent.com/CDAT/jupyter-vcdat/master/docs/notebooks/getting_started.ipynb)
 4. [Load variables](Load-Variables) from the data
 5. [Plot the variables](Plot-Variables)
-6. Advanced Features
+6. Peruse some [advanced features](Advanced-Features)
