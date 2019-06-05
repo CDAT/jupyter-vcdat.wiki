@@ -13,3 +13,4 @@ The following steps will help you to get started using VCDAT:
 3. [Access some data](Access-Data)
 4. [Load variables](Load-Variables) from the data
 5. [Plot the variables](Plot-Variables)
+6. Advanced Features
