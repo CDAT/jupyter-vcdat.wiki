@@ -1,7 +1,7 @@
-Frequently Asked Questions (FAQ)
+# Frequently Asked Questions (FAQ)
 
-Q1. How do I change the colormap?
-A1. In a cell type 
+### Q1. How do I change the colormap?
+In a cell type 
 ```python
 vcs.listelements("colormap")
 ```
