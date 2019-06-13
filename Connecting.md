@@ -4,15 +4,13 @@ Follow the instructions on the [Deploy page](Deploy).
 
 # Using VCDAT at NERSC
 
-You need to ask to be added to the `uvcdat` group. Please email cdat-support@llnl.gov
-
 Log onto Cori.
 
 Create a file named `.override-jupyter` in your HOME directory.
 
 In this file simply add this:
 ```
-exec /global/common/software/uvcdat/miniconda3/envs/jupyter-vcdat/bin/jupyter-labhub "$@"
+exec env XDG_RUNTIME_DIR=/tmp/ shifter --volume=$(pwd):/home/jovyan --image=cdoutrix/vcdat:latest -- jupyter-labhub "$@"
 ```
 
 Make the file executable:
