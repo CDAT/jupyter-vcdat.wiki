@@ -30,10 +30,11 @@ If this command fails, try:
 source activate jupyter-vcdat
 ```
 
-Then run:
+Navigate to a parent folder that contains data you want to examine or notebooks you want to run, then type:
 ```
 jupyter-lab
 ```
+Note: you must launch JupyterLab from a the highest level folder you want to be able to access. Jupyter can see folders below the directory from which it was launched, but it cannot see directories above its launch directory.
 
 This should launch a web page which displays the JupyterLab interface. If this does not occur, look at the message that is displayed, copy the URL in the message and paste it into your browser.
 
