@@ -44,10 +44,15 @@ If the browser seems to hang or nothing happens you can try one of the following
 NOTE: Google Chrome is the preferred browser.
 
 # Using VCDAT on crunchy
+# (disabled for now)
+
+
+**Until we figured out how to run the hub via secure login on crunchy it has been temporarily disabled.**
+
 
 Please use Google Chrome which is the preferred browser.
 
-If you are using firefox and it keeps redirecting you to the https site do the following (in Firefox):
+If you are using Firefox and it keeps redirecting you to the https site do the following (in Firefox):
 
 ```
     Go to about:config
@@ -60,4 +65,4 @@ http://crunchy.llnl.gov:8080
 Log in using your crunchy credentials.
 
 # Once Connected
-Once you have connected and you see something when you go to http://localhost:8888 (or http://crunchy.llnl.gov:8080 if you are on crunchy) in your browser, JuptyerLab has loaded and you are now ready to make use of VCDAT. Please see the [User Interface](User-Interface) and [Access Data](Access-Data) pages for next steps and more information.
+Once you have connected and you see something when you go to http://localhost:8888 (or http://crunchy.llnl.gov:8080 if you are on crunchy) in your browser, JupyterLab has loaded and you are now ready to make use of VCDAT. Please see the [User Interface](User-Interface) and [Access Data](Access-Data) pages for next steps and more information.
