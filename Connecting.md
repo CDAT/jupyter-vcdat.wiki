@@ -10,7 +10,7 @@ Create a file named `.override-jupyter` in your HOME directory.
 
 In this file simply add this:
 ```
-exec shifter --volume=$(pwd):/run --volume=$(pwd):/home/jovyan --image=cdoutrix/vcdat:latest -- jupyter-labhub "$@"
+exec shifter --volume=$(pwd):/run --volume=$(pwd):/home/jovyan --image=cdoutrix/vcdat:rgma -- jupyter-labhub "$@"
 ```
 
 Make the file executable:
