@@ -57,10 +57,11 @@ http://localhost:8888
 
 First install [docker](https://docs.docker.com/) on your system.
 
+Here we choose port 8890 just in case you already have a local one running at the default 8888
 Then run:
 
 ```
-docker run -p 8081:8081  -p 8888:8888 -it  cdoutrix/vcdat:latest jupyter-lab
+docker run -p 8081:8081  -p 8890:8890 -it  cdoutrix/vcdat:latest jupyter-lab --port=8890
 ```
 
 Look in the output for the token value, for example:
@@ -69,7 +70,7 @@ Look in the output for the token value, for example:
 Serving notebooks from local directory: /home/jovyan
 0 active kernels
 The Jupyter Notebook is running at:
-http://(55161a793285 or 127.0.0.1):8888/?token=20bbbe820ddf95d0e269cbec61e131ead96e3ea3020db8c2
+http://(55161a793285 or 127.0.0.1):8890/?token=20bbbe820ddf95d0e269cbec61e131ead96e3ea3020db8c2
 ```
 
 Point your browser to:
