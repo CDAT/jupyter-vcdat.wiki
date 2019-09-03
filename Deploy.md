@@ -13,7 +13,7 @@ git clone https://github.com/CDAT/jupyter-vcdat.git
 Change into the directory containing the repo and type in the following commands:
 
 ```
-bash ./install_script.sh
+./install_script.sh
 ```
 
 For more info see our [README file.](https://github.com/CDAT/jupyter-vcdat/blob/master/README.md)
