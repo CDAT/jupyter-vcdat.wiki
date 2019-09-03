@@ -65,4 +65,4 @@ http://crunchy.llnl.gov:8080
 Log in using your crunchy credentials.
 
 # Once Connected
-Once you have connected and you see something when you go to http://localhost:8888 (or http://crunchy.llnl.gov:8080 if you are on crunchy) in your browser, JupyterLab has loaded and you are now ready to make use of VCDAT. Please see the [User Interface](User-Interface) and [Access Data](Access-Data) pages for next steps and more information.
+Once you have connected and you see something when you go to http://localhost:8888 in your browser, JupyterLab has loaded and you are now ready to make use of VCDAT. Please see the [User Interface](User-Interface) and [Access Data](Access-Data) pages for next steps and more information.
