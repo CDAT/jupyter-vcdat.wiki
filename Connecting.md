@@ -43,6 +43,7 @@ If the browser seems to hang or nothing happens you can try one of the following
 
 NOTE: Google Chrome is the preferred browser.
 
+<!--
 # Using VCDAT on crunchy
 # (disabled for now)
 
@@ -63,6 +64,8 @@ Point your browser to:
 http://crunchy.llnl.gov:8080
 
 Log in using your crunchy credentials.
+
+-->
 
 # Once Connected
 Once you have connected and you see something when you go to http://localhost:8888 in your browser, JupyterLab has loaded and you are now ready to make use of VCDAT. Please see the [User Interface](User-Interface) and [Access Data](Access-Data) pages for next steps and more information.
