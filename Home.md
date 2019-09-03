@@ -10,4 +10,4 @@ The JupyterLab file browser allows you to double click on a file to open it. Unf
 
 * [Getting Started](Getting-Started)
 * Launch JupyterLab interface from [your computer or a local network](Deploy)
-* [Connect](Connecting) to and launch JupyterLab interface on NERSC's Cori machine, LLNL's ACME1 or LLNL's crunchy
+* [Connect](Connecting) to and launch JupyterLab interface on NERSC's Cori machine, or LLNL's ACME1.
