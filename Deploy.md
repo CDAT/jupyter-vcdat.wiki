@@ -1,7 +1,7 @@
 There are many ways to deploy VCDAT on your system
   * [from sources](#from-sources)
   * [using docker](#using-docker)
-  * [using Kubernetes](#using-kubernetes)
+<!--- so   * [using Kubernetes](#using-kubernetes)-->
 
 # From Source
 
@@ -39,7 +39,7 @@ This should launch a web page which displays the JupyterLab interface. If this d
 
 Note: you must launch JupyterLab from the highest level folder you want to be able to access. Jupyter can see folders below the directory from which it was launched, but it cannot see directories above its launch directory.
 
-## For a system-wide deployment
+<!---## For a system-wide deployment
 
 Use:
 
@@ -49,7 +49,7 @@ jupyterhub --Spawner.cmd="['jupyter-labhub']" --port 8888
 
 And then point your browser to:
 
-http://localhost:8888
+http://localhost:8888-->
 
 
 
@@ -57,11 +57,11 @@ http://localhost:8888
 
 First install [docker](https://docs.docker.com/) on your system.
 
-Here we choose port 8890 just in case you already have a local one running at the default 8888
+Here we choose port 9000 just in case you already have a local one running at the default 8888
 Then run:
 
 ```
-docker run -p 8081:8081  -p 8890:8890 -it  cdoutrix/vcdat:latest jupyter-lab --port=8890
+docker run -p 9000:9000 -it  cdat/vcdat:latest jupyter-lab --port=9000
 ```
 
 Look in the output for the token value, for example:
@@ -70,16 +70,16 @@ Look in the output for the token value, for example:
 Serving notebooks from local directory: /home/jovyan
 0 active kernels
 The Jupyter Notebook is running at:
-http://(55161a793285 or 127.0.0.1):8890/?token=20bbbe820ddf95d0e269cbec61e131ead96e3ea3020db8c2
+http://(55161a793285 or 127.0.0.1):9000/?token=20bbbe820ddf95d0e269cbec61e131ead96e3ea3020db8c2
 ```
 
 Point your browser to:
 
-`http://localhost:8888/?token=INSERT_YOUR_TOKEN_VALUE_HERE`
+`http://localhost:9000/?token=INSERT_YOUR_TOKEN_VALUE_HERE`
 
 for example:
 
-`http://localhost:8888/?token=20bbbe820ddf95d0e269cbec61e131ead96e3ea3020db8c2`
+`http://localhost:9000/?token=20bbbe820ddf95d0e269cbec61e131ead96e3ea3020db8c2`
 
 Make sure to match the token value. 
 
@@ -89,12 +89,12 @@ Make sure to match the token value.
 To access your local files simply mount them in the docker command line:
 
 ```
-docker run -p 8081:8081  -p 8888:8888 -v $PWD:/home/jovyan/my_data -it  cdoutrix/vcdat:latest jupyter-lab
+docker run -p 9000:9000 -v $PWD:/home/jovyan/my_data -it  cdat/vcdat:latest jupyter-lab
 ```
 
 This will mount your current directory into ~/my_data in the container.
 
-# Using kubernetes
+<!---# Using kubernetes
 
 Setup `kubernetes` and `helm` following steps [from this page](https://z2jh.jupyter.org/en/latest/index.html).
 
@@ -146,3 +146,4 @@ proxy-public   LoadBalancer   10.102.182.171   localhost     80:30720/TCP,443:30
 
 At this point simply point your browser to:
 http://localhost/
+-->
