@@ -10,7 +10,7 @@ Create a file named `.override-jupyter` in your HOME directory.
 
 In this file simply add this:
 ```
-exec shifter --volume=$(pwd):/run --volume=$(pwd):/home/jovyan --image=cdoutrix/vcdat:rgma -- jupyter-labhub "$@"
+exec shifter --volume=$(pwd):/run --volume=$(pwd):/home/jovyan --image=cdat/vcdat:latest -- jupyter-labhub "$@"
 ```
 
 Make the file executable:
@@ -25,6 +25,7 @@ https://jupyter.nersc.gov/hub/home
 Login, select Cori and you are all setup.
 
 
+<!--
 # Using VCDAT on ACME1
 
 Log into acme1 via:
@@ -43,7 +44,6 @@ If the browser seems to hang or nothing happens you can try one of the following
 
 NOTE: Google Chrome is the preferred browser.
 
-<!--
 # Using VCDAT on crunchy
 # (disabled for now)
 
